@@ -4,5 +4,5 @@ services:
     build: .
     image: nixie-site
     ports:
-      - "8090:8080"
+      - "27431:27431"
     restart: unless-stopped
