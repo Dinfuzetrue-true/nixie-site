@@ -1,0 +1,8 @@
+name: nixie
+services:
+  nixie:
+    build: .
+    image: nixie-site
+    ports:
+      - "8090:8080"
+    restart: unless-stopped
